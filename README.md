@@ -1,0 +1,2 @@
+# placeholder-image
+placeholder-image
